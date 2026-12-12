@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ernesto Oropeza | Actuarial portfolio</title>
+  <meta name="description" content="Ernesto Oropeza: applied mathematics and physics at CSULB, five actuarial exams passed, building pricing and reserving models on public data.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="#top">Ernesto Oropeza</a>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Résumé and contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">Ernesto Oropeza</h1>
+        <p class="lede">Applied mathematics and physics student heading into actuarial work. Five exams passed, and three pricing and reserving projects underway on public data.</p>
+        <p class="seeking">Looking for an entry-level actuarial analyst role in the Los Angeles area.</p>
+      </div>
+
+      <div class="hero-triangle">
+        <div class="table-wrap">
+          <table class="triangle" id="triangle">
+            <caption>Cumulative paid claims by accident year and months of development, in $ thousands. Illustrative figures.</caption>
+            <!-- Filled in by script.js -->
+          </table>
+        </div>
+        <div class="triangle-controls">
+          <button type="button" class="project-btn" id="project-btn">Project the rest</button>
+          <p class="triangle-note" id="triangle-note" aria-live="polite">The hatched cells are claims not yet reported. Actuaries fill them in with a projection.</p>
+        </div>
+        <noscript><p class="triangle-note">This table is interactive and needs JavaScript.</p></noscript>
+      </div>
+    </section>
+
+    <section class="block" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="block-body prose">
+        <p>I study applied mathematics (B.S.) and physics (B.A.) at Cal State Long Beach, with a finance minor. Ten years of continuous math study sit behind that. My first programming language was C++, from my first college semester.</p>
+        <p>I have passed Exams P, FM, SRM, IFM, and FAM toward the ASA designation. ALTAM and PA remain.</p>
+        <p>Across health, life, and property and casualty, I am building one model per line of business from public data. Each project below shows its real status.</p>
+      </div>
+    </section>
+
+    <section class="block" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <ul class="block-body projects">
+        <li class="project">
+          <h3>Health claim cost model</h3>
+          <p>Predicts annual health care spending from the Medical Expenditure Panel Survey (MEPS, 2023 and 2024), and compares a generalized linear model against gradient boosting.</p>
+          <dl>
+            <div><dt>Line of business</dt><dd>Health</dd></div>
+            <div><dt>Built with</dt><dd>SQL, Python, and a started R version</dd></div>
+            <div><dt>Status</dt><dd><span class="dot is-active" aria-hidden="true"></span>In progress. Exploration notebooks, figures, and first models are done.</dd></div>
+          </dl>
+        </li>
+
+        <li class="project">
+          <h3>Term life pricing model</h3>
+          <p>Prices term life insurance from the 2015 Valuation Basic Table, using age nearest birthday.</p>
+          <dl>
+            <div><dt>Line of business</dt><dd>Life</dd></div>
+            <div><dt>Built with</dt><dd>Excel and VBA</dd></div>
+            <div><dt>Status</dt><dd><span class="dot is-active" aria-hidden="true"></span>In progress. Data, VBA, and a README are on GitHub.</dd></div>
+            <div><dt>Code</dt><dd><a href="https://github.com/Feared81/term-life-pricing">github.com/Feared81/term-life-pricing</a></dd></div>
+          </dl>
+        </li>
+
+        <li class="project">
+          <h3>Property and casualty loss reserving</h3>
+          <p>Estimates unpaid claims from a loss development triangle, the same kind of table at the top of this page.</p>
+          <dl>
+            <div><dt>Line of business</dt><dd>Property and casualty</dd></div>
+            <div><dt>Built with</dt><dd>R</dd></div>
+            <div><dt>Status</dt><dd><span class="dot" aria-hidden="true"></span>Planned. The R environment is set up; the analysis has not started.</dd></div>
+          </dl>
+        </li>
+      </ul>
+    </section>
+
+    <section class="block" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Skills</h2>
+      <div class="block-body skills">
+        <div>
+          <h3>Working skills</h3>
+          <p>Python, R, SQL, pandas, NumPy, TensorFlow, LaTeX, and the core ideas of pricing and reserving.</p>
+        </div>
+        <div>
+          <h3>Learning now</h3>
+          <p>Excel (a refresh), Go, and PostgreSQL.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Résumé and contact</h2>
+      <div class="block-body">
+        <p class="resume-link"><a href="assets/Ernesto_Oropeza_Resume.pdf">Download my résumé (PDF)</a></p>
+        <ul class="contact-list">
+          <li><span>GitHub</span> <a href="https://github.com/Feared81">github.com/Feared81</a></li>
+          <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/your-profile">linkedin.com/in/your-profile</a></li>
+          <li><span>Email</span> <a href="mailto:your-email@example.com">your-email@example.com</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Written by hand in HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
