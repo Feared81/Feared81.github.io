@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coding course projects | Ernesto Oropeza</title>
+  <meta name="description" content="Guided coding projects in Python and Go that Ernesto Oropeza built through Boot.dev while learning to program.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300..600&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#course-projects">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">Ernesto Oropeza</a>
+    <nav aria-label="Sections">
+      <a href="index.html#about">About</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="index.html#contact">Résumé and contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="block" id="course-projects" aria-labelledby="course-projects-title">
+      <h2 id="course-projects-title">Coding course projects</h2>
+      <div class="block-body">
+        <div class="prose">
+          <p>These are guided projects from <a href="https://www.boot.dev">Boot.dev</a>'s back-end developer course, built while I learned Python and Go. Each one is finished, on GitHub, and has a README explaining how to run it.</p>
+          <p>My actuarial projects are the main work, and they're on the <a href="index.html#projects">home page</a>.</p>
+        </div>
+
+        <ul class="block-body projects" style="margin-top: 2rem;">
+          <li class="project">
+            <h3>Pokedex CLI</h3>
+            <p>A command-line Pokédex: explore areas, catch Pokémon, and inspect them from an interactive prompt, using live data from the PokéAPI.</p>
+            <dl>
+              <div><dt>Built with</dt><dd>Go and the PokéAPI</dd></div>
+              <div><dt>What I practiced</dt><dd>A read-eval-print loop, calling a REST API and decoding JSON, a thread-safe in-memory cache with automatic expiry, and Go tests</dd></div>
+              <div><dt>Status</dt><dd><span class="dot is-active" aria-hidden="true"></span>Completed. A Boot.dev guided project.</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/Feared81/pokedexcli">github.com/Feared81/pokedexcli</a></dd></div>
+            </dl>
+          </li>
+
+          <li class="project">
+            <h3>AI coding agent</h3>
+            <p>A command-line agent that takes a task in plain English and uses a language model to list, read, run, and edit code, with all file access locked inside one sample folder.</p>
+            <dl>
+              <div><dt>Built with</dt><dd>Python, the OpenAI SDK, and OpenRouter</dd></div>
+              <div><dt>What I practiced</dt><dd>Tool calling with JSON schemas, the agent loop, and safety checks that keep file access and code execution in a sandbox</dd></div>
+              <div><dt>Status</dt><dd><span class="dot is-active" aria-hidden="true"></span>Completed. A Boot.dev guided project.</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/Feared81/aiagent">github.com/Feared81/aiagent</a></dd></div>
+            </dl>
+          </li>
+
+          <li class="project">
+            <h3>Asteroids</h3>
+            <p>A classic Asteroids-style arcade game: fly a ship through an asteroid field and shoot the rocks apart before they hit you.</p>
+            <dl>
+              <div><dt>Built with</dt><dd>Python and pygame</dd></div>
+              <div><dt>What I practiced</dt><dd>Object-oriented programming with inheritance, the game loop, and collision detection</dd></div>
+              <div><dt>Status</dt><dd><span class="dot is-active" aria-hidden="true"></span>Completed. A Boot.dev guided project.</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/Feared81/asteroids">github.com/Feared81/asteroids</a></dd></div>
+            </dl>
+          </li>
+
+          <li class="project">
+            <h3>BookBot</h3>
+            <p>Reads a book from a text file and reports its word count and how often each letter appears. My first Boot.dev project.</p>
+            <dl>
+              <div><dt>Built with</dt><dd>Python (standard library only)</dd></div>
+              <div><dt>What I practiced</dt><dd>File input, counting with dictionaries, sorting, and my first use of Git and GitHub</dd></div>
+              <div><dt>Status</dt><dd><span class="dot is-active" aria-hidden="true"></span>Completed. A Boot.dev guided project.</dd></div>
+              <div><dt>Code</dt><dd><a href="https://github.com/Feared81/bookbot">github.com/Feared81/bookbot</a></dd></div>
+            </dl>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p></p>
+  </footer>
+</body>
+</html>
